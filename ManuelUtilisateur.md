@@ -1,0 +1,35 @@
+# Principe de base
+
+OpenTweetBar est un outil de gestion collaboratif de comptes twitter. Il permet donc :
+
+* De gérer un ou plusieurs comptes Twitter
+* de gérer les accès de chaque personne à chaque compte de manière individuel
+* de mettre en place une validation des tweets réalisés
+* De consulter l'historique des actions (tweet et validation) effectué.
+
+## Pouvoir de validation
+
+OpenTweetBar permet une validation par plusieurs utilisateurs d'un tweet. Le principe est le suivant :
+
+* Chaque utilisateur a un pouvoir de vote, représenté par un nombre de points (il peut être différent pour chaque compte twitter enregistré dans OpenTweetBar)
+* Chaque tweet demande 100 points pour être validé
+
+### Exemple d'application
+
+**Double validation**
+
+Éric et Sophie gèrent en commun un compte Twitter, @MidiPyForEver. Chaque tweet doit être validé par les deux utilisateurs. Il suffit pour cela de donner à Éric et Sophie un pouvoir de 50 points sur le compte @MidiPyForEver.
+
+**Règle des trois pirates**
+
+Huit personnes gèrent un compte en commun, @AlsaceBretzel. Chaque tweet doit être validé par au moins trois personnes. Il suffit pour cela de donner aux huit utilisateurs un pouvoir de 34 points. Il faudra obligatoirement trois personnes pour valider un tweet.
+
+**Gestion des exceptions**
+
+Il est parfaitement possible de donner un pouvoir différent à différent utilisateur. Il est possible d'appliquer par exemple la règle des trois pirates (34 points par comptes) sauf pour un utilisateur (un porte-parole par exemple) qui aurait alors 66 points (besoin d'une validation) ou 100 points (aucune validation n'est nécessaire).
+
+## interface
+
+L'interface d'OpenTweetBar se divise en deux. En haut, sur fond noir, se trouve une barre d'outil permettant de se connecter, de gérer son compte, de changer la langue et d'accéder aux pages "tweet", "historique" et "Validation".
+Le reste de l'écran, sur fond blanc, vous présente le contenu des pages.
+
