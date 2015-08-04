@@ -33,3 +33,12 @@ Il est parfaitement possible de donner un pouvoir différent à différent utili
 L'interface d'OpenTweetBar se divise en deux. En haut, sur fond noir, se trouve une barre d'outil permettant de se connecter, de gérer son compte, de changer la langue et d'accéder aux pages "tweet", "historique" et "Validation".
 Le reste de l'écran, sur fond blanc, vous présente le contenu des pages.
 
+# Utilisation
+## Inscription au service
+
+Pour s'inscrire, cliquez sur le bouton "Me connecter" puis sur le lien "m'enregistrer". Dans le nouveau formulaire, remplissez les champs.
+**Attention : ** utilisez de préférence votre identifiant Twitter, cela vous permettra de recevoir des notifications directement via twitter.
+
+## Connexion au service
+
+Pour le connecter, cliquez sur le bouton "Me connecter" puis saisissez vos informations d'identification. Une fois connecté, vous verrez apparaitre votre identifiant en haut à droite dans le menu.
