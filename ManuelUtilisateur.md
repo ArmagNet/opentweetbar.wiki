@@ -2,19 +2,21 @@
 
 [OpenTweetBar](https://www.opentweetbar.net/) est un outil de gestion collaboratif de comptes [Twitter](https://twitter.com/?lang=fr). Il permet donc :
 
-* De gérer un ou plusieurs comptes Twitter
-* de gérer les accès de chaque personne à chaque compte de manière individuel
-* de mettre en place une validation des tweets réalisés
-* De consulter l'historique des actions (tweet et validation) effectué.
+* De gérer un ou plusieurs comptes Twitter,
+* de gérer les accès de chaque personne à chaque compte de manière individuel,
+* de mettre en place une validation des tweets réalisés,
+* de consulter l'historique des actions (tweet et validation) effectué.
 
 ## Pouvoir de validation
 
-OpenTweetBar permet une validation par plusieurs utilisateurs d'un tweet. Le principe est le suivant :
+OpenTweetBar permet une validation par plusieurs utilisateurs d'un tweet. Les principes sont les suivants :
 
 * Chaque utilisateur a un pouvoir de vote, représenté par un nombre de points (il peut être différent pour chaque compte twitter enregistré dans OpenTweetBar)
-* Chaque tweet demande 100 points pour être validé
+* Chaque tweet demande un certain nombre de points pour être validé
 
-### Exemple d'application
+### Exemples d'application
+
+Pour la suite, le nombre de points pour valider un tweet est fixé à 100.
 
 **Double validation**
 
@@ -30,15 +32,15 @@ Il est parfaitement possible de donner un pouvoir différent à différent utili
 
 ## interface
 
-L'interface d'OpenTweetBar se divise en deux. En haut, sur fond noir, se trouve une barre d'outil permettant de se connecter, de gérer son compte, de changer la langue et d'accéder aux pages "tweet", "historique" et "Validation".
+L'interface d'OpenTweetBar se divise en deux. En haut, sur fond noir, se trouve une barre d'outil permettant de se connecter, de gérer son compte, de changer la langue et d'accéder aux pages "tweet", "historique" et "validation".
 Le reste de l'écran, sur fond blanc, vous présente le contenu des pages.
 
 # Utilisation
 ## Inscription au service
 
 Pour s'inscrire, cliquez sur le bouton "Me connecter" puis sur le lien "m'enregistrer". Dans le nouveau formulaire, remplissez les champs.
-**Attention : ** utilisez de préférence votre identifiant Twitter, cela vous permettra de recevoir des notifications directement via twitter.
+**Attention : ** utilisez de préférence votre identifiant Twitter, cela vous permettra de recevoir des notifications directement via Twitter.
 
 ## Connexion au service
 
-Pour le connecter, cliquez sur le bouton "Me connecter" puis saisissez vos informations d'identification. Une fois connecté, vous verrez apparaitre votre identifiant en haut à droite dans le menu.
+Pour le connecter, cliquez sur le bouton "Me connecter" puis saisissez vos informations d'identification. Une fois connecté, vous verrez apparaître votre identifiant en haut à droite dans le menu.
