@@ -1,6 +1,6 @@
 # Principe de base
 
-OpenTweetBar est un outil de gestion collaboratif de comptes [Twitter](https://twitter.com/?lang=fr). Il permet donc :
+[OpenTweetBar](https://www.opentweetbar.net/) est un outil de gestion collaboratif de comptes [Twitter](https://twitter.com/?lang=fr). Il permet donc :
 
 * De gérer un ou plusieurs comptes Twitter
 * de gérer les accès de chaque personne à chaque compte de manière individuel
